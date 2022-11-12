@@ -64,3 +64,4 @@ Basado en el circuito integrado [ACS712ELC-20A](https://www.farnell.com/datashee
 * [Using TFT_eSPI library on esp32](https://iotips.tech/using-tft_espi-library-on-esp32/)
 * [ESP32 Memory Types](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-guides/memory-types.html)
 * [ESP32 Heap Memory Allocation](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/system/mem_alloc.html)
+* [Documenting Code](https://docs.espressif.com/projects/esp-idf/en/latest/esp32s2/contribute/documenting-code.html)
