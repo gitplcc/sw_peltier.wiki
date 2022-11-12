@@ -1,5 +1,8 @@
 # Cámara termostática
 
+## Módulo de control
+
+
 ## Módulo puente H
 
 [DBH-12V](https://www.amazon.es/Conductor-Controlador-Velocidad-Autom%C3%B3viles-corriente/dp/B07XL418WW)
@@ -36,6 +39,10 @@ Esta placa de controlador está especialmente diseñada para motores sin núcleo
 ## Sensor de corriente módulo Peltier
 
 Basado en el circuito integrado [ACS712ELC-20A](https://www.farnell.com/datasheets/2353988.pdf)
+
+## Sensor de temperatura
+
+[LM335Z](https://www.electronicaembajadores.com/datos/pdf1/ss/sste/lm335.pdf)
 
 ## Enlaces de interés
 
