@@ -2,10 +2,14 @@
 
 ## Módulo de control
 
+## Pantalla táctil
+* [2.8" TFT 240xRGBx320 (14P)](https://es.aliexpress.com/item/4000210180957.html?gatewayAdapt=glo2esp&spm=a2g0o.productlist.0.0.3fde5c767GLh0O&algo_pvid=808a381d-f54c-41a1-a38d-9a9940994011&aem_p4p_detail=202109261114373045022969785220013770958&algo_exp_id=808a381d-f54c-41a1-a38d-9a9940994011-1&pdp_ext_f=%7B%22sku_id%22%3A%2212000025265833429%22%7D)
+* [ST7789V](https://newhavendisplay.com/content/datasheets/FST7789V.pdf)
+
+<img src="https://ae01.alicdn.com/kf/S8a58e3a148d546c9903749eae4a0a6c4W.jpg" alt="Pinout" style="height: 785px; width:400px;"/>
 
 ## Módulo puente H
-
-[DBH-12V](https://www.amazon.es/Conductor-Controlador-Velocidad-Autom%C3%B3viles-corriente/dp/B07XL418WW)
+* [DBH-12V](https://www.amazon.es/Conductor-Controlador-Velocidad-Autom%C3%B3viles-corriente/dp/B07XL418WW)
 
 ### Descripción
 
@@ -39,6 +43,8 @@ Esta placa de controlador está especialmente diseñada para motores sin núcleo
 ## Sensor de corriente módulo Peltier
 
 Basado en el circuito integrado [ACS712ELC-20A](https://www.farnell.com/datasheets/2353988.pdf)
+
+<img src="https://m.media-amazon.com/images/I/61ToLpCjKEL._SL1500_.jpg" alt="Current sensor" style="height: 300px; width:300px;"/>
 
 ## Sensor de temperatura
 
