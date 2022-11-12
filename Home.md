@@ -41,3 +41,4 @@ Basado en el circuito integrado [ACS712ELC-20A](https://www.farnell.com/datashee
 * [ESP32 ADC – Read Analog Values with Arduino IDE](https://randomnerdtutorials.com/esp32-adc-analog-read-arduino-ide)
 * [Working with ESP32 Audio Sampling](https://www.toptal.com/embedded/esp32-audio-samplinghttps://www.toptal.com/embedded/esp32-audio-sampling)
 * [HiFreq_ADC.ino](https://github.com/espressif/arduino-esp32/blob/master/libraries/ESP32/examples/I2S/HiFreq_ADC/HiFreq_ADC.ino)
+* [LVGL-Arduino](https://docs.lvgl.io/master/get-started/platforms/arduino.html)
