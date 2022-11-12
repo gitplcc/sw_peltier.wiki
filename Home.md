@@ -50,7 +50,7 @@ Basado en el circuito integrado [ACS712ELC-20A](https://www.farnell.com/datashee
 
 $$V_{out} = 0,5 \text{V} + 0,185 \frac{\text{V}}{\text{A}} \times I_{in}$$
 
-Para $I_{in} \in [0, 3] \text{A}$, $V_{out} \in [0,5, 1,055] \text{V}$.
+Para $I_{in} \in [0, 3] \text{A}$, $V_{out} \in [0,5, 1,055] \text{V}$. Dentro del rango del ADC del ESP32.
 
 <img src="https://m.media-amazon.com/images/I/61ToLpCjKEL._SL1500_.jpg" alt="Current sensor" height="400px" width="400px"/>
 
@@ -60,7 +60,7 @@ Basado en el circuito integrado [LM335Z](https://www.electronicaembajadores.com/
 
 $$V_{out} = 2,98 \text{V} + 0,01 \frac{\text{V}}{\text{ºC}} \times T$$
 
-Para $T \in [-40, 70] \text{ºC}$, $V_{out} \in [2,58, 3,68] \text{V}$.
+Para $T \in [-40, 70] \text{ºC}$, $V_{out} \in [2,58, 3,68] \text{V}$. ***Fuera del rango*** del ADC del ESP32.
 
 ## Enlaces de interés
 
