@@ -4,10 +4,11 @@
 
 [DBH-12V](https://www.amazon.es/Conductor-Controlador-Velocidad-Autom%C3%B3viles-corriente/dp/B07XL418WW)
 
-### Descripción:
+### Descripción
+
 Esta placa de controlador está especialmente diseñada para motores sin núcleo y funcionará muy bien con motores sin núcleo. Admite control de motor hacia adelante y hacia atrás y control de velocidad PWM. Esta placa utiliza MOSFET con una resistencia interna extremadamente baja, con control de banda muerta que minimiza las pérdidas del interruptor MOSFET y mejora la tasa de utilización de la fuente de alimentación. El chip controlador MOSFET tiene una función de freno de hardware incorporada y una función de retroalimentación de energía. Es una buena opción para motores CC ordinarios y motores sin núcleo, etc.
 
-### Especificación:
+### Especificación
 
 * Modelo: DBH-1A
 * Voltaje nominal: 5-12 V / DC (14.6 V máx.)
