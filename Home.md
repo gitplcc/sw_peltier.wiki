@@ -65,11 +65,12 @@ Para $T \in [-40, 70] \text{ºC}$, $V_{out} \in [2,58, 3,68] \text{V}$. ***Fuera
 ## Enlaces de interés
 
 ### APIs
-
-* [ESP32 Arduino core GitHub project](https://github.com/espressif/arduino-esp32).
+* [Arduino-ESP32 Online Documentation](https://docs.espressif.com/projects/arduino-esp32/en/latest/)
+* [ESP32 Arduino core GitHub project](https://github.com/espressif/arduino-esp32)
 
 ### Conversión analógico-digital
 
+* [API ADC](https://docs.espressif.com/projects/arduino-esp32/en/latest/api/adc.html)
 * [ESP32 ADC – Read Analog Values with Arduino IDE](https://randomnerdtutorials.com/esp32-adc-analog-read-arduino-ide)
 * [Working with ESP32 Audio Sampling](https://www.toptal.com/embedded/esp32-audio-sampling)
 * [ESP32 ADC DMA scanning through I2S](https://github.com/espressif/arduino-esp32/blob/master/libraries/ESP32/examples/I2S/HiFreq_ADC/HiFreq_ADC.ino)
