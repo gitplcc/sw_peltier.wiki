@@ -35,3 +35,9 @@ Esta placa de controlador está especialmente diseñada para motores sin núcleo
 ## Sensor de corriente módulo Peltier
 
 Basado en el circuito integrado [ACS712ELC-20A](https://www.farnell.com/datasheets/2353988.pdf)
+
+## Enlaces de interés
+
+* [ESP32 ADC – Read Analog Values with Arduino IDE](https://randomnerdtutorials.com/esp32-adc-analog-read-arduino-ide)
+* [Working with ESP32 Audio Sampling](https://www.toptal.com/embedded/esp32-audio-samplinghttps://www.toptal.com/embedded/esp32-audio-sampling)
+* [HiFreq_ADC.ino](https://github.com/espressif/arduino-esp32/blob/master/libraries/ESP32/examples/I2S/HiFreq_ADC/HiFreq_ADC.ino)
