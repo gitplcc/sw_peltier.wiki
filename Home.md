@@ -55,13 +55,38 @@ Basado en el circuito integrado [ACS712ELC-20A](https://www.farnell.com/datashee
 
 ## Enlaces de interés
 
+### APIs
+
 * [ESP32 Arduino core GitHub project](https://github.com/espressif/arduino-esp32).
+
+### Conversión analógico-digital
+
 * [ESP32 ADC – Read Analog Values with Arduino IDE](https://randomnerdtutorials.com/esp32-adc-analog-read-arduino-ide)
 * [Working with ESP32 Audio Sampling](https://www.toptal.com/embedded/esp32-audio-sampling)
 * [ESP32 ADC DMA scanning through I2S](https://github.com/espressif/arduino-esp32/blob/master/libraries/ESP32/examples/I2S/HiFreq_ADC/HiFreq_ADC.ino)
 * [ESP32 Inter-IC Sound (I2S)](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/peripherals/i2s.html)
+
+### Interfaz gráfica
+
 * [LVGL-Arduino](https://docs.lvgl.io/master/get-started/platforms/arduino.html)
 * [Using TFT_eSPI library on esp32](https://iotips.tech/using-tft_espi-library-on-esp32/)
+
+### Gestión de la memoria
+
 * [ESP32 Memory Types](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-guides/memory-types.html)
 * [ESP32 Heap Memory Allocation](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/system/mem_alloc.html)
+
+### Multitarea:
+
+* [Multitasking con FreeRTOS, ESP32 y Arduino](https://savjee.be/blog/multitasking-esp32-arduino-freertos)
+* [TaskScheduler](https://github.com/arkhipenko/TaskScheduler)
+* [Ejemplo FreeRTOS ESP32](https://github.com/espressif/arduino-esp32/blob/master/libraries/ESP32/examples/FreeRTOS/FreeRTOS.ino)
+
+### Test y logging
+
+* [ArduinoLog](https://github.com/thijse/Arduino-Log)
+* [ArduinoUnit](https://github.com/mmurdoch/arduinounit)
+
+### Documentación
+
 * [Documenting Code](https://docs.espressif.com/projects/esp-idf/en/latest/esp32s2/contribute/documenting-code.html)
