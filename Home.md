@@ -76,7 +76,7 @@ Basado en el circuito integrado [ACS712ELC-20A](https://www.farnell.com/datashee
 * [ESP32 Memory Types](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-guides/memory-types.html)
 * [ESP32 Heap Memory Allocation](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/system/mem_alloc.html)
 
-### Multitarea:
+### Multitarea
 
 * [Multitasking con FreeRTOS, ESP32 y Arduino](https://savjee.be/blog/multitasking-esp32-arduino-freertos)
 * [TaskScheduler](https://github.com/arkhipenko/TaskScheduler)
