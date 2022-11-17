@@ -85,7 +85,7 @@ Para $T \in [-40, 70] \text{ºC}$, $V_{out} \in [2,58, 3,68] \text{V}$. ***Fuera
     * [Display](https://docs.lvgl.io/master/porting/display.html#display-interface)
     * [Dispositivo de entrada](https://docs.lvgl.io/master/porting/indev.html#input-device-interface)
 * Programa de ejemplo [inicialización](https://github.com/lvgl/lvgl/blob/master/examples/arduino/LVGL_Arduino/LVGL_Arduino.ino) LVGL en Arduino.
-* Programa de ejemplo [calibración](https://github.com/lvgl/lvgl/blob/master/examples/arduino/LVGL_Arduino/LVGL_Arduino.ino) de la pantalla táctil.
+* Programa de ejemplo [calibración](https://github.com/Bodmer/TFT_eSPI/blob/master/examples/Generic/Touch_calibrate/Touch_calibrate.ino) de la pantalla táctil.
 ### Gestión de la memoria
 
 * [ESP32 Memory Types](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-guides/memory-types.html)
