@@ -70,6 +70,7 @@ Para $T \in [-40, 70] \text{ºC}$, $V_{out} \in [2,58, 3,68] \text{V}$. ***Fuera
 
 ### Conversión analógico-digital
 
+* [Conversión ADC continua](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/peripherals/adc_continuous.html)
 * [API ADC](https://docs.espressif.com/projects/arduino-esp32/en/latest/api/adc.html)
 * [ESP32 ADC – Read Analog Values with Arduino IDE](https://randomnerdtutorials.com/esp32-adc-analog-read-arduino-ide)
 * [Working with ESP32 Audio Sampling](https://www.toptal.com/embedded/esp32-audio-sampling)
@@ -80,7 +81,11 @@ Para $T \in [-40, 70] \text{ºC}$, $V_{out} \in [2,58, 3,68] \text{V}$. ***Fuera
 
 * [LVGL-Arduino](https://docs.lvgl.io/master/get-started/platforms/arduino.html)
 * [Using TFT_eSPI library on esp32](https://iotips.tech/using-tft_espi-library-on-esp32/)
-
+* Portabilidad LVGL:
+    * [Display](https://docs.lvgl.io/master/porting/display.html#display-interface)
+    * [Dispositivo de entrada](https://docs.lvgl.io/master/porting/indev.html#input-device-interface)
+* Programa de ejemplo [inicialización](https://github.com/lvgl/lvgl/blob/master/examples/arduino/LVGL_Arduino/LVGL_Arduino.ino) LVGL en Arduino.
+* Programa de ejemplo [calibración](https://github.com/lvgl/lvgl/blob/master/examples/arduino/LVGL_Arduino/LVGL_Arduino.ino) de la pantalla táctil.
 ### Gestión de la memoria
 
 * [ESP32 Memory Types](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-guides/memory-types.html)
