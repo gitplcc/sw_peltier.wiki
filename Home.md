@@ -70,8 +70,9 @@ Para $T \in [-40, 70] \text{ºC}$, $V_{out} \in [2,58, 3,68] \text{V}$. ***Fuera
 
 ### Conversión analógico-digital
 
-* [Conversión ADC continua](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/peripherals/adc_continuous.html)
-* [API ADC](https://docs.espressif.com/projects/arduino-esp32/en/latest/api/adc.html)
+* [API Arduino ADC](https://docs.espressif.com/projects/arduino-esp32/en/latest/api/adc.html)
+* [API ESP-IDF ADC](https://docs.espressif.com/projects/esp-idf/en/release-v4.3/esp32/api-reference/peripherals/adc.html#analog-to-digital-converter)
+* [API ESP-IDF Conversión ADC continua](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/peripherals/adc_continuous.html)
 * [ESP32 ADC – Read Analog Values with Arduino IDE](https://randomnerdtutorials.com/esp32-adc-analog-read-arduino-ide)
 * [Working with ESP32 Audio Sampling](https://www.toptal.com/embedded/esp32-audio-sampling)
 * [ESP32 ADC DMA scanning through I2S](https://github.com/espressif/arduino-esp32/blob/master/libraries/ESP32/examples/I2S/HiFreq_ADC/HiFreq_ADC.ino)
