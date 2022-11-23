@@ -13,36 +13,11 @@
 <img src="https://ae01.alicdn.com/kf/S8a58e3a148d546c9903749eae4a0a6c4W.jpg" alt="Pinout4" height="1569px" width="800px"/>
 
 ## Módulo puente H
-* [DBH-12V](https://www.amazon.es/Conductor-Controlador-Velocidad-Autom%C3%B3viles-corriente/dp/B07XL418WW)
-
-### Descripción
-
-Esta placa de controlador está especialmente diseñada para motores sin núcleo y funcionará muy bien con motores sin núcleo. Admite control de motor hacia adelante y hacia atrás y control de velocidad PWM. Esta placa utiliza MOSFET con una resistencia interna extremadamente baja, con control de banda muerta que minimiza las pérdidas del interruptor MOSFET y mejora la tasa de utilización de la fuente de alimentación. El chip controlador MOSFET tiene una función de freno de hardware incorporada y una función de retroalimentación de energía. Es una buena opción para motores CC ordinarios y motores sin núcleo, etc.
+* [Controlador 2 Motores con L298 - 2,0 A](https://www.electronicaembajadores.com/es/Productos/Detalle/LCMM037/modulos-electronicos/modulos-driver-controladores-de-motores/controlador-2-motores-paso-a-paso-con-l298-2-0-a)
 
 ### Especificación
 
-* Modelo: DBH-1A
-* Voltaje nominal: 5-12 V / DC (14.6 V máx.)
-* Corriente de reposo: <30mA ± 5mA
-* Corriente de operación: 0A-30A por canal Máx.
-* Resistencia interna (por canal): 12mΩ
-* Carga de impedancia: 200 kHz
-* Ciclo de trabajo de control PWM: 0% ~ 98%
-* Frecuencias recomendadas:
-    - Motor normal: 16 kHz
-    - Motor sin núcleo: 80 kHz
-    - Refrigeración de semiconductores: 500hz ~ 80kHz
-* Nivel de voltaje de entrada:
-    - Nivel de voltaje inferior: 0 a 5V
-    - Nivel de voltaje más alto: 2.5-13 V (la placa es compatible con los típicos 3.3 V, 5 V, 12 V)
-* Corriente de salida muestreada:
-    - Corriente de potencia de salida muestreada para muestreo de microcontroladores de un solo chip
-      para hacer un procesamiento de limitación de corriente.
-
-* Voltaje de salida CT (V) = Corriente (A) x 0.155
-
-* Tamaño: 7.2 x 5.7 x 2cm / 2.83 x 2.24 x 0.78 "
-
+[Hoja de características](https://www.electronicaembajadores.com/Datos/pdf1/sm/smci/l298.pdf)
 
 ## Sensor de corriente módulo Peltier
 
