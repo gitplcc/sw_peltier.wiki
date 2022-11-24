@@ -10,7 +10,6 @@
 <img src="https://ae01.alicdn.com/kf/S808ab43508bd4a3db1bb34fb151e1e74N.jpg" alt="Pinout1" height="1569px" width="800px"/>
 <img src="https://ae01.alicdn.com/kf/S8cbcba0af92943c9b9bd15ef53112865e.jpg" alt="Pinout2" height="1569px" width="800px"/>
 <img src="https://ae01.alicdn.com/kf/S52f120238cef41d7844f65b30894f3ec2.jpg" alt="Pinout3" height="1569px" width="800px"/>
-<img src="https://ae01.alicdn.com/kf/S8a58e3a148d546c9903749eae4a0a6c4W.jpg" alt="Pinout4" height="1569px" width="800px"/>
 
 ## Módulo puente H
 * [Controlador 2 Motores con L298 - 2,0 A](https://www.electronicaembajadores.com/es/Productos/Detalle/LCMM037/modulos-electronicos/modulos-driver-controladores-de-motores/controlador-2-motores-paso-a-paso-con-l298-2-0-a)
