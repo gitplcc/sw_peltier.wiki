@@ -11,11 +11,12 @@
 <img src="https://ae01.alicdn.com/kf/S52f120238cef41d7844f65b30894f3ec2.jpg" alt="Pinout3" height="1569px" width="800px"/>
 
 ## Módulo puente H
-* [Controlador 2 Motores con L298 - 2,0 A](https://www.electronicaembajadores.com/es/Productos/Detalle/LCMM037/modulos-electronicos/modulos-driver-controladores-de-motores/controlador-2-motores-paso-a-paso-con-l298-2-0-a)
+* [Controlador 2 Motores con L298 - 2,0 A](https://wiki.keyestudio.com/Ks0063_keyestudio_L298N_Motor_Driver_Board_Module)
 
 ### Especificación
 
-[Hoja de características](https://www.electronicaembajadores.com/Datos/pdf1/sm/smci/l298.pdf)
+* [Hoja de características L298](https://www.st.com/resource/en/datasheet/l298.pdf)
+* [Aplicaciones de los drivers en puente monolíticos](https://www.st.com/content/ccc/resource/technical/document/application_note/05/b0/f0/25/e5/1c/4f/ba/CD00003776.pdf/files/CD00003776.pdf/jcr:content/translations/en.CD00003776.pdf)
 
 ## Sensor de corriente módulo Peltier
 
