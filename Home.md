@@ -17,6 +17,7 @@
 
 * [Hoja de características L298](https://www.st.com/resource/en/datasheet/l298.pdf)
 * [Aplicaciones de los drivers en puente monolíticos](https://www.st.com/content/ccc/resource/technical/document/application_note/05/b0/f0/25/e5/1c/4f/ba/CD00003776.pdf/files/CD00003776.pdf/jcr:content/translations/en.CD00003776.pdf)
+* [Hoja de características 78L05](https://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=https%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2Fua78l)
 
 ## Sensor de corriente módulo Peltier
 
