@@ -53,6 +53,11 @@ Para $T \in [-40, 70] \text{ºC}$, $V_{out} \in [2,58, 3,68] \text{V}$. ***Fuera
 * [ESP32 ADC DMA scanning through I2S](https://github.com/espressif/arduino-esp32/blob/master/libraries/ESP32/examples/I2S/HiFreq_ADC/HiFreq_ADC.ino)
 * [ESP32 Inter-IC Sound (I2S)](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/peripherals/i2s.html)
 
+### PWM
+
+* [LEDC (Control de leds)](https://docs.espressif.com/projects/esp-idf/en/release-v4.3/esp32/api-reference/peripherals/ledc.html)
+* [MCPWM (Control de motores)](https://docs.espressif.com/projects/esp-idf/en/release-v4.3/esp32/api-reference/peripherals/mcpwm.html)
+
 ### Interfaz gráfica
 
 * [LVGL-Arduino](https://docs.lvgl.io/master/get-started/platforms/arduino.html)
